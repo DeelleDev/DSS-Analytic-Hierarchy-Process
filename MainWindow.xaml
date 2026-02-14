@@ -1,0 +1,25 @@
+﻿<Window x:Class="DSS_Lab1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:DSS_Lab1"
+        mc:Ignorable="d"
+        Title="Метод аналізу ієрархій" Height="550" Width="900" HorizontalAlignment="Center" VerticalAlignment="Center" Icon="/icon.png">
+    <DockPanel>
+        <Menu DockPanel.Dock="Top" >
+            <Button Content="Завантажити" FontSize="16" Width="100" Click="loadState_Click"/>
+            <Button Content="Зберегти" FontSize="16" Width="100" Click="saveState_Click"/>
+        </Menu>
+        <StackPanel DockPanel.Dock="Left" Width="200" Background="#19000000">
+            <Button x:Name="Button1" Content="Початок" FontSize="16" Padding="1,10,1,10" FontWeight="Bold" BorderThickness="1,2,1,1" Background="#FF0000B4" Foreground="White" Click="Button1_Click" />
+            <Button x:Name="Button2" Content="Критерії" FontSize="16" Padding="1,10,1,10" FontWeight="Bold" Background="#FFC8C8C8" Click="Button2_Click" IsEnabled="False"/>
+            <Button x:Name="Button3" Content="Альтернативи" FontSize="16" Padding="1,10,1,10" FontWeight="Bold" Background="#FFC8C8C8" IsEnabled="False" Click="Button3_Click"/>
+            <Button x:Name="Button4"  Content="Порівняння критерії" FontSize="16" Padding="1,10,1,10" FontWeight="Bold" Background="#FFC8C8C8" IsEnabled="False" Click="Button4_Click"/>
+            <Button x:Name="Button5" Content="Порівняння альтернатив" FontSize="16" Padding="1,10,1,10" FontWeight="Bold" Background="#FFC8C8C8" IsEnabled="False" Click="Button5_Click"/>
+            <Button x:Name="Button6" Content="Результат" FontSize="16" Padding="1,10,1,10" FontWeight="Bold" Background="#FFC8C8C8" BorderThickness="1,1,1,2" IsEnabled="False" Click="Button6_Click"/>
+
+        </StackPanel>
+        <Frame  x:Name="mainFrame" DockPanel.Dock="Right"/>
+    </DockPanel>
+</Window>
